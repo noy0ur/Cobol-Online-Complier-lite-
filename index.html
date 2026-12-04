@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101522">
+  <title>COBOL Lab — Online Compiler</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="/"><span class="logo">C</span><span>COBOL <b>LAB</b><small>ONLINE COMPILER</small></span></a>
+  <div class="status"><i></i> GnuCOBOL workspace</div>
+</header>
+<main class="shell">
+  <section class="intro">
+    <div><p class="eyebrow">WRITE · COMPILE · RUN</p><h1>Your COBOL workspace.</h1><p class="sub">A responsive browser-based COBOL editor for iPhone, Android tablets and Windows.</p></div>
+    <div class="chip">FREE · SELF-HOSTED</div>
+  </section>
+  <section class="toolbar">
+    <div class="file"><span class="fileicon">▤</span> main.cob <span class="muted">· Free format</span></div>
+    <div class="actions">
+      <button class="secondary" id="sampleBtn">Load sample</button>
+      <button class="run" id="runBtn"><span>▶</span> Run program</button>
+    </div>
+  </section>
+  <section class="workspace">
+    <div class="editor-panel">
+      <div class="panel-head"><span>EDITOR</span><span id="lineCount">1 LINE</span></div>
+      <div class="editor-wrap"><div class="gutter" id="gutter">1</div><textarea id="source" spellcheck="false" autocapitalize="off" autocomplete="off">{{ default_source }}</textarea></div>
+      <div class="editor-foot"><span>COBOL · UTF-8</span><span>Tip: use DISPLAY to print output</span></div>
+    </div>
+    <div class="right-panel">
+      <div class="panel-head"><span>STANDARD INPUT <small>(OPTIONAL)</small></span><button class="text-btn" id="clearInput">Clear</button></div>
+      <textarea id="stdin" class="stdin" placeholder="Type input for ACCEPT statements..."></textarea>
+      <div class="panel-head output-head"><span>OUTPUT</span><span id="resultState" class="state">READY</span></div>
+      <pre id="output" class="output">Your program output will appear here.
+
+Press “Run program” to compile and execute.</pre>
+    </div>
+  </section>
+  <section class="info-grid">
+    <article><span class="info-icon">⌘</span><div><b>Real COBOL compiler</b><p>Compiles with GnuCOBOL on the server — not a simulated output.</p></div></article>
+    <article><span class="info-icon">↗</span><div><b>Works across devices</b><p>Open the same web app in Safari, Chrome, Edge or Firefox.</p></div></article>
+    <article><span class="info-icon">⏱</span><div><b>Execution limits</b><p>Compilation and program execution have time limits.</p></div></article>
+  </section>
+  <footer>COBOL LAB <span>·</span> Built for learning and practice</footer>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+services:
+  cobol-web:
+    build: .
+    ports:
+      - "5000:5000"
+    environment:
+      COMPILE_TIMEOUT: "10"
+      RUN_TIMEOUT: "3"
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m,noexec,nosuid
+    mem_limit: 512m
+    cpus: 1.0
+    pids_limit: 64
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    restart: unless-stopped
